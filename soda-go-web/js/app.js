@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Burbujas decorativas animadas.
   document.querySelectorAll(".bubbles").forEach((layer) => {
-    for (let i = 0; i < 28; i++) {
+    for (let i = 0; i < 60; i++)  {
       const bubble = document.createElement("span");
       const size = 5 + Math.random() * 22;
       bubble.className = "bubble";
