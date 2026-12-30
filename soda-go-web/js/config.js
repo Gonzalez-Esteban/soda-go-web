@@ -3,5 +3,5 @@
 // Ejemplo Argentina: 5491178125273
 window.SODA_CONFIG = {
   whatsapp: "5491178125273",
-  instagram: "https://www.instagram.com/"
+  instagram: "https://www.instagram.com/soda.go.caba"
 };
