@@ -6,7 +6,7 @@ a{text-decoration:none}
 .hero{position:relative;min-height:780px;display:grid;grid-template-columns:54% 46%;overflow:hidden;background:linear-gradient(110deg,#063d80,#0754b7 55%,#0754b7)}
 .hero-photo{
   position:absolute;
-  inset:-84px auto 0 0;
+  inset:-40px auto 0 0;
   width:50%;
   background:url('../img/productos-portada.webp') center top/cover no-repeat;
   opacity:.98;
